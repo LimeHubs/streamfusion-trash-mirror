@@ -1,10 +1,10 @@
 {
-  "version": "4ac860d",
-  "synced_at": "2026-12-31T09:06:05Z",
-  "upstream_sha": "4ac860d",
-  "cf_count": 302,
+  "version": "64dbf10",
+  "synced_at": "2027-01-01T09:30:12Z",
+  "upstream_sha": "64dbf10",
+  "cf_count": 303,
   "cf_count_radarr": 155,
-  "cf_count_sonarr": 147,
+  "cf_count_sonarr": 148,
   "template_count": 25,
   "keep_patterns": [
     "french-",
